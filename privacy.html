@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>元宝排班 (YuanBao Shift) - 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f7f8fb; --card: #ffffff; --text: #141923; --muted: #5a6578;
+      --accent: #0f7b94; --gold: #c97d12; --border: #e2e7f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12161e; --card: #1b202b; --text: #f2f5fa; --muted: #9aa6ba;
+        --accent: #79dcf1; --gold: #f5c46e; --border: #2e3747;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 16px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.68;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    .nav { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .nav a {
+      padding: 5px 12px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--card); color: var(--accent); font-size: 0.84rem; font-weight: 600; text-decoration: none;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 20px;
+    }
+    h1 { font-size: 1.55rem; margin: 0 0 6px; }
+    h2 { font-size: 1.12rem; margin: 18px 0 8px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.95rem; }
+    .meta { color: var(--muted); font-size: 0.86rem; margin-bottom: 14px; }
+    .badge {
+      display: inline-block; padding: 4px 10px; border-radius: 999px;
+      font-size: 0.78rem; font-weight: 600; background: rgba(15, 123, 148, 0.14);
+      color: var(--accent); margin-bottom: 10px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <a href="#zh-hans">简体中文</a>
+      <a href="#zh-hant">繁體中文</a>
+      <a href="#en">English</a>
+      <a href="#ja">日本語</a>
+      <a href="#ko">한국어</a>
+      <a href="./support.html">Support / 技术支持 →</a>
+    </div>
+
+    <div class="card" id="zh-hans">
+      <span class="badge">100% Offline-First · Zero Data Collection</span>
+      <h1>元宝排班（YuanBao Shift）隐私政策</h1>
+      <div class="meta">生效日期：2026-12-22 · 开发者：Bo Zhang</div>
+      <p>《元宝排班》（<strong>YuanBao Shift: Work &amp; Pay</strong>）由独立开发者 Bo Zhang 开发。我们深知排班行程与个人工时薪资属于高度敏感的个人隐私，因此本应用采用<strong>纯离线本地优先、零数据收集、零第三方广告追踪</strong>设计。</p>
+      <h2>1. 我们不收集任何个人数据</h2>
+      <ul>
+        <li>本应用<strong>没有自有后台服务器</strong>，不含任何第三方统计、崩溃采集或广告 SDK，不向任何外部服务器发送您的排班或工资数据。</li>
+        <li>您录入的所有排班表、班别模板、时薪、底薪、加班工时与备注均仅保存在您设备本地沙盒（App Group <code>group.com.yuanbao.shift</code>，仅用于主应用与本机桌面/锁屏小组件共享显示）。</li>
+        <li>「看图排班」使用 iOS 系统进程外 <code>PhotosPicker</code>，仅临时读取您单次点选的一张排班图片用于对照，无需访问您的整个相册权限，且图片不落盘、不上传。</li>
+      </ul>
+      <h2>2. 可选系统权限与 Apple 官方服务</h2>
+      <ul>
+        <li><strong>系统闹钟权限（AlarmKit）</strong>：仅在您主动开启「班次自动起床强闹钟」时向 iOS 系统注册本地起床闹钟，数据不离开本机。</li>
+        <li><strong>面容 ID / 触控 ID（LocalAuthentication）</strong>：仅在开启「薪资页 Face ID 防窥锁」时调用系统安全隔区完成本机核验，应用不访问或存储任何生物特征数据。</li>
+        <li><strong>iCloud 同步（可选）</strong>：开启后，数据仅通过 Apple 官方 <code>NSUbiquitousKeyValueStore</code> 同步至您本人的私有 iCloud 空间，开发者无法访问。</li>
+        <li><strong>应用内购买（StoreKit 2）</strong>：由 Apple App Store 官方处理，适用 <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple 标准最终用户许可协议 (EULA)</a>。</li>
+      </ul>
+      <p>联系邮箱：<a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a></p>
+    </div>
+
+    <div class="card" id="zh-hant" lang="zh-Hant">
+      <h1>元寶排班（YuanBao Shift）隱私權政策</h1>
+      <div class="meta">生效日期：2026-12-22 · 開發者：Bo Zhang</div>
+      <p>《元寶排班》採<strong>純離線本機優先、零資料收集、零廣告追蹤</strong>架構。我們沒有任何自有伺服器，亦未內建任何第三方分析或廣告 SDK。</p>
+      <ul>
+        <li>所有班表、時薪、加班費與備註僅儲存於您裝置本機沙盒；「看圖排班」透過系統 <code>PhotosPicker</code> 單張選取，無需開放完整相簿權限。</li>
+        <li><code>AlarmKit</code> 系統鬧鐘與 <code>Face ID</code> 薪資防窺鎖均完全於裝置本機執行；選用的 iCloud 同步僅傳輸至您個人的 Apple iCloud 帳戶空間。</li>
+      </ul>
+      <p>聯絡信箱：<a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a></p>
+    </div>
+
+    <div class="card" id="en" lang="en">
+      <h1>Privacy Policy (English)</h1>
+      <div class="meta">Effective Date: December 22, 2026 · Developer: Bo Zhang</div>
+      <p><strong>YuanBao Shift: Work &amp; Pay</strong> is built with strict privacy-by-design principles. We <strong>do not collect, transmit, rent, or sell</strong> any personal data, shift schedules, or salary figures.</p>
+      <ul>
+        <li><strong>Zero Servers &amp; Zero Trackers</strong>: The app contains zero third-party analytics or advertising SDKs and makes zero external web requests. All roster and payroll records remain locally on your device.</li>
+        <li><strong>Zero-Permission Photo Reference</strong>: The Photo Reference bar uses Apple's out-of-process <code>PhotosPicker</code> to display a single image you select in memory—no photo library permission is requested and no image is uploaded.</li>
+        <li><strong>AlarmKit &amp; Face ID</strong>: System wake-up alarms (iOS 26 <code>AlarmKit</code>) and biometric salary lock (<code>LocalAuthentication</code>) execute strictly on-device via Apple system APIs.</li>
+        <li><strong>Optional iCloud Sync &amp; StoreKit 2</strong>: Optional sync uses your private Apple iCloud Key-Value Store container. Purchases are processed directly by Apple under the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a>.</li>
+      </ul>
+      <p>Contact: <a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a></p>
+    </div>
+
+    <div class="card" id="ja" lang="ja">
+      <h1>プライバシーポリシー（日本語）</h1>
+      <div class="meta">発効日：2026年12月22日 · 開発者：Bo Zhang</div>
+      <p><strong>元宝シフト（YuanBao Shift）</strong>は完全オフライン優先設計であり、ユーザーの勤務表・時給・給与データや個人情報を<strong>一切収集・送信・販売いたしません</strong>。外部サーバー、広告SDK、解析SDKは一切含まれていません。AlarmKit目覚ましやFace IDロックはすべて端末内で完結し、任意のiCloud同期はお客様の個人iCloudアカウント内にのみ保存されます。お問い合わせ：<a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a></p>
+    </div>
+
+    <div class="card" id="ko" lang="ko">
+      <h1>개인정보 처리방침 (한국어)</h1>
+      <div class="meta">시행일: 2026-12-22 · 개발자: Bo Zhang</div>
+      <p><strong>위안바오 교대근무 (YuanBao Shift)</strong>는 100% 오프라인 로컬 우선 아키텍처로 설계되었으며, 사용자의 근무표·시급·급여 정보나 개인정보를 <strong>수집, 전송 또는 제3자에게 제공하지 않습니다</strong>. 자체 서버나 광고·분석 SDK가 전혀 없으며, AlarmKit 기상 알람과 Face ID 급여 잠금은 기기 내에서만 처리됩니다. 문의: <a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a></p>
+    </div>
+  </div>
+</body>
+</html>

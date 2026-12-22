@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>元宝排班 (YuanBao Shift) - 技术支持与常见问题 / Support</title>
+  <style>
+    :root {
+      --bg: #f7f8fb; --card: #ffffff; --text: #141923; --muted: #5a6578;
+      --accent: #0f7b94; --gold: #c97d12; --border: #e2e7f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12161e; --card: #1b202b; --text: #f2f5fa; --muted: #9aa6ba;
+        --accent: #79dcf1; --gold: #f5c46e; --border: #2e3747;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 16px 60px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.68;
+    }
+    .container { max-width: 800px; margin: 0 auto; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 20px;
+    }
+    h1 { font-size: 1.55rem; margin: 0 0 8px; }
+    h2 { font-size: 1.12rem; margin: 18px 0 6px; color: var(--accent); }
+    p, li { font-size: 0.95rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 14px; }
+    .btn {
+      display: inline-block; margin-top: 8px; padding: 10px 18px;
+      background: var(--accent); color: #fff; border-radius: 999px;
+      font-weight: 600; text-decoration: none;
+    }
+    @media (prefers-color-scheme: dark) { .btn { color: #12161e; } }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>元宝排班（YuanBao Shift）技术支持 / Support</h1>
+      <div class="meta">一秒盖章轮班表 · 38 国法定假日多倍算薪 &amp; iOS 26 AlarmKit 班次强闹钟</div>
+      <p>感谢使用《元宝排班》（YuanBao Shift: Work &amp; Pay）！如有任何使用疑问、功能建议或国家/地区节假日规则反馈，欢迎随时发送邮件联系开发者：</p>
+      <a class="btn" href="mailto:bob.zh0319@gmail.com?subject=YuanBao%20Shift%20Support">Email Support: bob.zh0319@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h1>常见问题（FAQ）</h1>
+      <h2>Q1：如何 30 秒对照医院/门店排班照片排完一整月？</h2>
+      <p>在「排班日历」底部点击<strong>「连续排班」</strong>开启画板，点<strong>「看图排班」</strong>选择群里的排班表截图固定在日历上方（支持双指放大平移），选中底部印章后点哪天盖哪天，点错可随时点<strong>「撤销」</strong>；规律倒班也可点<strong>「规律轮班铺排」</strong>一键铺满 30～180 天。</p>
+
+      <h2>Q2：跨午夜大夜班（如 22:00 → 次日 07:00）与每月 26 日跨月考勤怎么设置？</h2>
+      <p>在印章中直接设置上班 <code>22:00</code>、下班 <code>07:00</code>，系统自动识别为次日下班并扣除无薪休息分钟数；在「工时算薪 → 算薪规则」中将截账日设为 <code>26</code>，跨午夜班次会严格归属排班起始日所在考勤周期核算。</p>
+
+      <h2>Q3：临时调休后，明早的起床强闹钟会自动取消吗？</h2>
+      <p>会的。开启「设置 → AlarmKit」后，只要把明日班次改为「休息 / 年假 / 病假」或在单日详情中勾选「跳过当日起床闹钟」，系统当秒自动撤销明日闹钟。</p>
+
+      <h2>Q4：如何导出工资核对表 (.csv)、系统日历 (.ics) 或迁移备份？</h2>
+      <p>日历页顶栏支持一键导出高清无薪资班表 PNG 图片（永久免费）与系统日历 <code>.ics</code> 文件（Pro）；算薪页顶栏右侧表格按钮可导出带 UTF-8 BOM 的 Excel/Numbers 工资核对单 <code>.csv</code>（Pro）；设置页提供永久免费的 JSON 备份导出与「完整恢复 / 智能合并」双模导入。</p>
+    </div>
+
+    <div class="card" lang="en">
+      <h1>Support &amp; Help (English / 日本語 / 한국어)</h1>
+      <p>Need help with <strong>YuanBao Shift: Work &amp; Pay</strong>? Contact <a href="mailto:bob.zh0319@gmail.com">bob.zh0319@gmail.com</a> (response within 24h).</p>
+      <ul>
+        <li><strong>Overnight Shifts</strong>: Set start <code>22:00</code> and end <code>07:00</code>—overnight hours &amp; unpaid breaks are calculated automatically.</li>
+        <li><strong>Salary Privacy Shield</strong>: Amounts default to <code>****</code>; tap the eye icon or enable Face ID lock in Settings.</li>
+        <li><strong>Restore Purchases</strong>: Tap <em>Restore Purchases</em> on the Pro screen on any device signed into your Apple Account.</li>
+      </ul>
+      <p><a href="./privacy.html">← Privacy Policy / 隐私政策 / プライバシーポリシー / 개인정보 처리방침</a></p>
+    </div>
+  </div>
+</body>
+</html>
